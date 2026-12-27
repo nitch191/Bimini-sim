@@ -14,7 +14,7 @@
    "kind": "aircraft",
    "name": "A318",
    "code": "Airbus",
-   "version": "V1.1.01",
+   "version": "V2.1",
    "ready": true,
    "about": "An A318 built on the Fenix A319.",
    "maker": "nitch19",
