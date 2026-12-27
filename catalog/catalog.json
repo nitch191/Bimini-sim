@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-26T22:59:59.945Z",
+ "updated": "2026-12-27T01:24:23.488Z",
  "site": {
   "name": "Bimini Simulations",
   "links": {
@@ -154,19 +154,34 @@
    "version": ""
   },
   "kclt": {
-   "about": "A reworked Charlotte Douglas.",
-   "areas": [],
-   "base": "FSDreamTeam KCLT",
+   "kind": "scenery",
+   "name": "Charlotte",
    "code": "KCLT",
+   "version": "V1.0.1",
+   "ready": true,
+   "about": "A reworked Charlotte Douglas.",
+   "maker": "BigTalt",
+   "storage": "1.7 GB",
+   "base": "FSDreamTeam KCLT",
+   "sim": "MSFS 2024",
+   "hero": "3c0a82e91452ddb7e3e75c2fade34686",
+   "pos": 50,
+   "shots": [
+    {
+     "id": "3ac5e8a6a98f705f4e671e89bc84a945",
+     "pos": 50
+    },
+    {
+     "id": "2bab45b34d200abca1426443a6e69f23",
+     "pos": 50
+    },
+    {
+     "id": "8f2ba6b1565220fc15c22ecd51ff0cd1",
+     "pos": 50
+    }
+   ],
    "download": "https://github.com/nitch191/Bimini-sim/releases/tag/KCLT",
    "extra": [],
-   "hero": "",
-   "kind": "scenery",
-   "maker": "BigTalt",
-   "name": "Charlotte",
-   "order": 2,
-   "pos": 45,
-   "ready": true,
    "sections": [
     {
      "body": "Old gates removed\nSpawn positions lined up with the gates\nGSX profile\nNew terminal\nCustom ground textures\nUpdated to real life",
@@ -185,10 +200,17 @@
      "t": "log"
     }
    ],
-   "shots": [],
-   "sim": "MSFS 2024",
-   "storage": "1.7 GB",
-   "version": "V1.0.1"
+   "order": 2,
+   "areas": [],
+   "crop": {
+    "pos": 50,
+    "x": 50,
+    "zoom": 1,
+    "rot": 0,
+    "flip": false,
+    "fit": false
+   },
+   "rowCrop": null
   },
   "klax": {
    "about": "Full LAX rebuild from the ground up",
