@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-27T01:24:23.488Z",
+ "updated": "2026-12-27T17:15:21.324Z",
  "site": {
   "name": "Bimini Simulations",
   "links": {
@@ -49,7 +49,7 @@
    "extra": [],
    "sections": [
     {
-     "body": "CFM engines\nSteep approach mode",
+     "body": "CFM and IAE (PW6000) engines\nSteep approach mode",
      "h": "What’s in it",
      "t": "list"
     },
@@ -59,7 +59,7 @@
       {
        "body": "",
        "d": "",
-       "v": "V1.1"
+       "v": "V2.1"
       }
      ],
      "t": "log"
@@ -68,23 +68,28 @@
    "order": 6,
    "areas": [
     {
-     "h": "Liveries",
+     "h": "Extras",
      "items": [
       {
-       "n": "Livery Pack 1",
-       "v": "V1",
+       "n": "ACJ ",
+       "v": "1.6",
        "by": "nitch19",
        "size": "",
-       "about": "Acroplis CFM, AFR CFM, Avianca IAE, Jet B CFM, Frontier CFM, Global jet LUX, CFM, LAN IAE, Mexicana CFM, Tarom CFM, ",
-       "pic": "8821077dbb5576c72f130a30d6f8b477",
-       "url": "https://github.com/nitch191/Bimini-sim/releases/tag/A318.L",
+       "about": "Transform your A318 into the ACJ318 Elite with a fully furnished private jet cabin. Requires A318 V2.1. Replaces the passenger cabin while installed. Uninstall to restore the standard passenger cabin.",
+       "pic": "4e2c112618a1a9595462806943864078",
+       "url": "https://github.com/nitch191/Bimini-sim/releases/download/ACJ.0.5.2/ACJ-Walk.zip",
        "crop": null
+      },
+      {
+       "n": "",
+       "v": "",
+       "by": "nitch19",
+       "size": "",
+       "about": "",
+       "pic": "",
+       "url": ""
       }
      ]
-    },
-    {
-     "h": "Extras",
-     "items": []
     }
    ],
    "crop": {
