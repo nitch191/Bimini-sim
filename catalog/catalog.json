@@ -16,7 +16,7 @@
    "code": "Airbus",
    "version": "V2.1",
    "ready": true,
-   "about": "An A318 built on the Fenix A319. DISCLAIMER : INCOMPATIBLE WITH ZCORE AND HUES. A319 UNAVAILABLE WHEN INSTALLED.",
+   "about": "An A318 built on the Fenix A319. DISCLAIMER: INCOMPATIBLE WITH ZCORE AND HUES. A319 UNAVAILABLE WHEN INSTALLED.",
    "maker": "nitch19",
    "storage": "",
    "base": "Fenix A319",
