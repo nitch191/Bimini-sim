@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-27T17:35:50.731Z",
+ "updated": "2026-12-27T18:24:12.790Z",
  "site": {
   "name": "Bimini Simulations",
   "links": {
@@ -16,7 +16,7 @@
    "code": "Airbus",
    "version": "V2.1",
    "ready": true,
-   "about": "An A318 built on the Fenix A319. DISCLAIMER: INCOMPATIBLE WITH ZCORE AND HUES. A319 UNAVAILABLE WHEN INSTALLED.",
+   "about": "An A318 built on the Fenix A319. DISCLAIMER : INCOMPATIBLE WITH ZCORE AND HUES. A319 UNAVAILABLE WHEN INSTALLED.",
    "maker": "nitch19",
    "storage": "",
    "base": "Fenix A319",
