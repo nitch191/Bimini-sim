@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-29T23:22:50.248Z",
+ "updated": "2026-12-29T23:51:08.917Z",
  "site": {
   "name": "Bimini Simulations",
   "links": {
@@ -729,25 +729,49 @@
    "storage": "1.0 GB",
    "version": "V1.0.1"
   },
-  "other": {
+  "ammiuc622": {
    "kind": "other",
-   "name": "Miscellaneous Add-ons",
+   "name": "Inibuilds A330",
    "code": "",
    "version": "",
-   "ready": false,
+   "ready": true,
    "about": "",
-   "maker": "",
+   "maker": "IniBuilds",
    "storage": "",
-   "base": "",
+   "base": "IniBuilds A330 Series",
    "sim": "MSFS 2024",
-   "hero": "",
+   "hero": "e1451b180b6d8059c98a4a0e4d554d76",
    "pos": 50,
    "shots": [],
    "download": "",
    "extra": [],
    "sections": [],
    "order": 8,
-   "areas": []
+   "areas": [
+    {
+     "h": "Enhancements",
+     "items": [
+      {
+       "n": "EIS1 Panel Mod",
+       "v": "V2.3",
+       "by": "nicomrq",
+       "size": "",
+       "about": "An EIS1 Panel mod for the A330 based on real Airbus Tehcnical Specifications.",
+       "pic": "c75a37dae47bd41960afa3f9d0a2f7e3",
+       "url": "https://github.com/nitch191/Bimini-sim/releases/download/A330.EIS1/EIS1-0.22.0-Worn.zip",
+       "crop": null
+      }
+     ]
+    }
+   ],
+   "crop": {
+    "pos": 50,
+    "x": 50,
+    "zoom": 1,
+    "rot": 0,
+    "flip": false,
+    "fit": false
+   }
   }
  }
 }
