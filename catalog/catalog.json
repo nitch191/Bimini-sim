@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-27T23:05:50.394Z",
+ "updated": "2026-12-29T23:19:42.452Z",
  "site": {
   "name": "Bimini Simulations",
   "links": {
@@ -17,7 +17,7 @@
    "version": "V2.1",
    "ready": true,
    "about": "An A318 built on the Fenix A319. DISCLAIMER : INCOMPATIBLE WITH ZCORE AND HUES. A319 UNAVAILABLE WHEN INSTALLED.",
-   "maker": "nitch19",
+   "maker": "nitch19, nicomrq",
    "storage": "",
    "base": "Fenix A319",
    "sim": "MSFS 2024",
@@ -73,7 +73,7 @@
       {
        "n": "N31WX",
        "v": "ACJ",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "747 MB",
        "about": "Fictional private ACJ318 paint for N31WX with CFM engines.",
        "pic": "4aca0eb30be892b0c046a6e1c95558fb",
@@ -90,7 +90,7 @@
       {
        "n": "P4-RLA",
        "v": "ACJ",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "685 MB",
        "about": "Fictional ACJ318 executive livery for P4-RLA with CFM engines.",
        "pic": "80fdc6311af5b5606cb4ff138b329637",
@@ -107,7 +107,7 @@
       {
        "n": "Acropolis Aviation G-NOAH",
        "v": "ACJ",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "616 MB",
        "about": "Fictional Acropolis Aviation executive paint for G-NOAH.",
        "pic": "b2ba768fa8bfecb9a53c507c6e5eaf13",
@@ -124,7 +124,7 @@
       {
        "n": "Air France 2009 F-GUGM",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "372 MB",
        "about": "Air France's 2009 colour scheme on F-GUGM.",
        "pic": "66fa7313c65ae66cfa96a4edac4864ff",
@@ -141,7 +141,7 @@
       {
        "n": "Air France Classic F-GUGA",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "683 MB",
        "about": "Classic Air France colours on F-GUGA.",
        "pic": "df3920b6f435c89d2ed2a84a5eff9169",
@@ -158,7 +158,7 @@
       {
        "n": "Air France Modern F-GUGO",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "267 MB",
        "about": "Modern Air France branding on F-GUGO.",
        "pic": "2447ea52db2448ed30b695db02d4561b",
@@ -175,7 +175,7 @@
       {
        "n": "Avianca Brasil PR-AVH",
        "v": "IAE",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "285 MB",
        "about": "Avianca Brasil colours on PR-AVH for the IAE variant.",
        "pic": "c7df47363ed87d114eb37e12615e6d59",
@@ -192,7 +192,7 @@
       {
        "n": "Avianca Colombia N593EL",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "276 MB",
        "about": "Avianca Colombia colours on N593EL for the CFM variant.",
        "pic": "2cdf70e56ceb3bea83f5ef1af824a06a",
@@ -209,7 +209,7 @@
       {
        "n": "British Airways G-EUNA",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "615 MB",
        "about": "British Airways colours on G-EUNA for the CFM variant.",
        "pic": "c7adaa8f4408cd0c1fa46e024425eae7",
@@ -226,7 +226,7 @@
       {
        "n": "Deer Jet B-320Q",
        "v": "ACJ",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "616 MB",
        "about": "Fictional Deer Jet executive livery for B-320Q.",
        "pic": "405dcde8185c0e0d66ff8fcfc071a7be",
@@ -243,7 +243,7 @@
       {
        "n": "Frontier Dolphin N803FR",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "344 MB",
        "about": "Fictional Frontier repaint with a dolphin on the tail of N803FR.",
        "pic": "7fe79ba3192e75f78e5c59c515a9b1a3",
@@ -260,7 +260,7 @@
       {
        "n": "Frontier Fox N802FR",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "417 MB",
        "about": "Fictional Frontier repaint with a fox on the tail of N802FR.",
        "pic": "2ea2edccd929094d91b90d9e6445f959",
@@ -277,7 +277,7 @@
       {
        "n": "Frontier Orca N801FR",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "344 MB",
        "about": "Fictional Frontier repaint with an orca on the tail of N801FR.",
        "pic": "9e9e4cac769f5a4a6c4e0cf37f1a900e",
@@ -294,7 +294,7 @@
       {
        "n": "Frontier Wolf N808FR",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "551 MB",
        "about": "Fictional Frontier repaint with a wolf on the tail of N808FR.",
        "pic": "b437b95a611bd166f05b48a17c3a6343",
@@ -311,7 +311,7 @@
       {
        "n": "Global Jet Luxembourg M-RBUS",
        "v": "ACJ",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "470 MB",
        "about": "Fictional Global Jet Luxembourg executive livery for M-RBUS.",
        "pic": "4d3595117fadf6590bd4284202d75030",
@@ -328,7 +328,7 @@
       {
        "n": "K5 Aviation D-APGS",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "359 MB",
        "about": "Fictional K5 Aviation executive livery for D-APGS.",
        "pic": "d4b89e7014c012c6c887e9ca127452fe",
@@ -345,7 +345,7 @@
       {
        "n": "LAN Chile CC-CVA",
        "v": "IAE",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "325 MB",
        "about": "LAN Chile colours on CC-CVA for the IAE variant.",
        "pic": "5079a360d07f96618cb9abdfbc6f5b17",
@@ -362,7 +362,7 @@
       {
        "n": "LAN Ecuador HC-CHO",
        "v": "IAE",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "192 MB",
        "about": "LAN Ecuador colours on HC-CHO for the IAE variant.",
        "pic": "f351d0b946559aa0f820e1014bf4259a",
@@ -379,7 +379,7 @@
       {
        "n": "Mexicana XA-UBT",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "140 MB",
        "about": "Mexicana colours on XA-UBT for the CFM variant.",
        "pic": "533b6d6476ae257148bd4459763d7c6b",
@@ -396,7 +396,7 @@
       {
        "n": "Sophar M-KATE",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "501 MB",
        "about": "Fictional Sophar executive livery for M-KATE.",
        "pic": "61b2f5975bdd9f97dddee9724a32b45c",
@@ -413,7 +413,7 @@
       {
        "n": "TAROM YR-ASB",
        "v": "CFM",
-       "by": "nitch19",
+       "by": "nicomrq",
        "size": "342 MB",
        "about": "TAROM colours on YR-ASB for the CFM variant.",
        "pic": "147640753e1ee43d5ad5b117273e5e12",
